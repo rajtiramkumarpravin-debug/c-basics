@@ -1,0 +1,79 @@
+/*this code is all example 
+of data  type to flags */
+
+#include <stdio.h>
+#include <stdbool.h> //this is directory for true or false use//
+
+int main() {
+	
+	int age = 17;
+	float num = 3.21;
+	char grade = 'A';
+	char name[] = "pravin";
+	double pi = 3.147526;
+	int x = +4;
+	int y = +8;
+	int z = +10;
+     
+    bool isOnline = true;
+    bool isStudent = false;
+    
+    x = z + y;
+    y = z - x;
+    z = y * x;
+    
+    int num1 = 1;
+    int num2 = 2;
+    int num3 = 3;
+    
+    float pizza = 4.01;
+    float burger = 1.99;
+    float thali = 0.99;
+    
+
+    double e = 2.17718182;
+    
+    
+    
+    
+	printf("your age is %d \n", age);
+	printf("your lucky num is %.2f \n", num);
+    printf("you exam grade %c \n ", grade);
+    printf("my name is %s \n", name);
+    printf(" the value of pi is %lf \n", pi);
+    printf("%d \n", x);
+    printf("%d \n", y);
+    printf("%d \n", z);
+    
+    if(isOnline){
+        printf("he is Online\n");
+    }
+    
+    else{
+        printf("he is not Online\n");
+    
+    }
+    
+    if (isStudent){
+        printf("he is Student\n");
+    }
+    else{
+        printf("he is not a Student\n");
+    }
+    
+    
+    printf("%.5d\n", num1);
+    
+    printf("%+4.2f \n", pizza);
+    printf("%+1.2f \n", burger);
+    printf("%2.2f \n", thali);
+    
+    
+    printf(" the value of pi is %lf \n",pi);
+    printf("the value of e is %lf \n", e);
+    
+    
+	return 0;
+
+}
+
